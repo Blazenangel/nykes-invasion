@@ -1,0 +1,17 @@
+Name,Slot,DisplayName,Description
+IronWill,Helmet,Iron Will,Immune to poison dizziness
+NightEyes,Helmet,Night Eyes,See farther in the dark
+ManaFont,Necklace,Mana Font,+30% mana regeneration
+LuckyCharm,Necklace,Lucky Charm,+5% crit chance
+Thorns,ChestPlate,Thorns,Enemies that hit you take 25% of the damage back
+Bulwark,ChestPlate,Bulwark,Take 8% less damage
+Alchemist,Belt,Alchemist,Potions are 25% stronger
+QuickDraw,Belt,Quick Draw,Every potion also restores 20 stamina
+Sprinter,Legs,Sprinter,Move 8% faster
+Steady,Legs,Steady,Immune to knockback
+Featherstep,Boots,Featherstep,Dodging costs 25% less stamina
+Stomp,Boots,Stomp,Dodging knocks back nearby enemies
+PackMule,Backpack,Pack Mule,Adds an extra row to your backpack
+EmberBand,Bracelet,Ember Band,Weapon hits have a 15% chance to Scorch
+StormBand,Bracelet,Storm Band,Weapon hits have a 15% chance to Shock
+FrostBand,Bracelet,Frost Band,Weapon hits have a 15% chance to make enemies Wet

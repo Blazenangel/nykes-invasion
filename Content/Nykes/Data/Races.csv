@@ -1,0 +1,9 @@
+Name,DisplayName,Health,Stamina,Mana,Strength,Faith,Endurance,Perk
+Human,Human,0,0,0,1,1,1,Adaptable: balanced stats (no perk in the doc yet)
+DemiHuman,Demi-human (dog or cat),1,1,1,0,1,0,Higher affinity with Nature skills
+Elf,Elf,0,1,3,0,1,0,Perk not set in the doc yet
+Dragonborn,Dragonborn,2,0,1,1,0,0,Higher affinity with Fire and Lightning; gains experience faster with those skills
+Gnome,Gnome,0,2,2,-1,2,0,Able to be stealthy
+Dwarf,Dwarf,2,-1,0,1,0,3,Better chance that upgraded items gain extra perks
+Goliath,Goliath,4,-1,0,2,0,0,Higher health
+Centaur,Centaur,1,4,0,0,0,1,Higher stamina

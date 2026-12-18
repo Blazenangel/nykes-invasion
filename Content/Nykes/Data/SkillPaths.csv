@@ -1,0 +1,9 @@
+Name,Attack,AttackEffect,Status,StatusEffect,SecondSkill,SecondSkillEffect,ManaCost,Cooldown
+Fire,Flamethrower,Breath fire in your view,Scorch,Damage over time,Ignite,Lights your weapon or flammable things in an area,18,2.5
+Air,Air Push,Pushes objects in your view,Winded,Drains stamina,Gusted,Stamina regen for you and your team,14,3
+Water,Waterblast,Water stream that pushes,Wet,Attack speed slowed,Froze Zone,Causes stun,14,2
+Earth,Rock Wall,A wall emerges,Sunken,Movement slowed,Sandstorm,Cloud of sand that blocks line of sight,16,6
+Nature,Rooted,Stunned by tree roots,,,Bird Dive; Wolf Cross,A bird dives down; two tamed wooden wolves cross in an X,16,5
+Lightning,Thunderclap,Shoots lightning from your view,Shocked,Repeated damage over time,Lightning Dash,Lightning-shaped dash with a trail,15,2.2
+Shadow,Clone,Stationary clone that mimics your attacks,Blinded,Reduced view and lighting,Encroached,Turns debuffs to their opposite and healing over time into a damage buff,20,10
+Faith,Righteous Slam,Slam; a glowing cross rises with a healing area,Inspired,Increased melee damage,Blessed,Healing over time,22,8

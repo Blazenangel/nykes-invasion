@@ -1,0 +1,13 @@
+Name,LeftHand,RightHand,WeaponClass,bTwoHanded,BaseDamage,RangeCm,Cooldown,StaminaCost,AltAction,Notes,InvHeight,InvWidth,OffhandInvHeight,OffhandInvWidth
+Longsword,Longsword,,Heavy,True,14,130,0.45,8,Heavy Swing,,5,2,0,0
+DualShortSwords,Short Sword,Short Sword,Light,False,6,95,0.17,4,Flip Grip,"Two short swords, one in each hand",3,1,3,1
+SpearAndShield,Spear,Shield,Shield,False,11,175,0.4,6,Block,,5,1,3,3
+ShortSwordAndShield,Short Sword,Shield,Shield,False,10,105,0.33,6,Block,,3,1,3,3
+ShortBow,Short Bow,,Ranged,True,8,0,0.3,3,Triple Shot,,3,2,0,0
+Longbow,Longbow,,Ranged,True,16,0,0.7,5,Piercing Shot,Higher damage at longer range than the short bow,5,2,0,0
+Crossbow,Crossbow,,Ranged,False,24,0,1.1,4,Charged Bolt,One-handed; charges while you swap equipment or keep it hidden,2,2,0,0
+MaceAndShield,Mace,Shield,Shield,False,13,95,0.5,7,Block,,3,2,3,3
+FishingPole,Fishing Pole,,Tool,False,6,145,0.4,4,Cast Hook (pulls),One-handed; hooks targets and pulls them closer,3,1,0,0
+Knife,Knife,,Light,False,8,75,0.2,3,Throwing Knife,,2,1,0,0
+Halberd,Halberd,,Heavy,True,15,165,0.6,9,Full Sweep,,6,2,0,0
+BattleAxe,Battle Axe,,Heavy,True,20,115,0.75,11,Cleave,,5,3,0,0

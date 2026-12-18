@@ -1,0 +1,7 @@
+Name,Type,Target,Goal,Title,Description,GoldReward,XPReward
+HuntRats,Hunt,SewerRat,12,Pest Control,Hunt 12 Sewer Rats in the Undercity,40,40
+HuntKnights,Hunt,CardBoundKnight,4,Break the Card-Bound,Defeat 4 Card-Bound Knights,60,60
+CollectSigils,Collect,SilverSigil,3,Lost Heirlooms,Recover 3 Silver Sigils from the Undercity,70,60
+Deliver,Deliver,SealedLetter,1,Special Delivery,Deliver a sealed letter to a random NPC in town,25,25
+Explore,Explore,Undercity,3,Into the Deep,Reach floor 3 of the Undercity,50,50
+RaidRatKing,Raid,RatKing,1,Raid: The Rat King,Defeat the Rat King,120,100

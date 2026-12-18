@@ -1,0 +1,10 @@
+Name,DisplayName,Count,Category,InvHeight,InvWidth
+Helmet,Helmet,1,BaseArmor,2,2
+Necklace,Necklace,1,Accessory,1,1
+ChestPlate,Chest plate,1,BaseArmor,3,2
+Belt,Belt,1,Accessory,1,2
+Legs,Legs,1,BaseArmor,2,2
+Boots,Boots,1,BaseArmor,2,2
+Backpack,Backpack,1,Utility,2,2
+Bracelet,Bracelet,2,Accessory,1,1
+Ring,Ring,4,Accessory,1,1

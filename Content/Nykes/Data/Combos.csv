@@ -1,0 +1,29 @@
+Name,PathA,PathB,ComboName,Description,bDesigned,RequiredLevel
+Fire_Air,Fire,Air,Fire Wall,A fire wall that pushes targets back in a path,True,5
+Fire_Water,Fire,Water,Steam Cloud,A steam cloud that does a small amount of damage over time for a few seconds,True,5
+Fire_Earth,Fire,Earth,Lava Wave,A lava wave that erupts from the ground and does area damage,True,5
+Fire_Nature,Fire,Nature,Flame Beasts,All the animals become a flame version of themselves,True,5
+Fire_Lightning,Fire,Lightning,Blazing Bolt,A lightning bolt in a line that leaves a trail of fire,True,5
+Fire_Shadow,Fire,Shadow,Burning Clone,The clone is set on fire and its attacks do burn damage,True,5
+Fire_Faith,Fire,Faith,Holy Fire,Righteous Slam does a fire area that heals teammates,True,5
+Air_Water,Air,Water,Water Shuriken,A thrown shuriken of water that does damage and knockback,True,5
+Air_Earth,Air,Earth,Stone Spiral,Rocks launched at the target in a spiral pattern,True,5
+Air_Nature,Air,Nature,Uprooting Gale,The enemy is rooted and a wind tornado lifts them into the air,True,5
+Air_Lightning,Air,Lightning,Storm Cloud,A small lightning cloud that strikes one location many times,True,5
+Air_Shadow,Air,Shadow,Shadow Swap,Swap places with the clone and do an Air Push,True,5
+Air_Faith,Air,Faith,Holy Cross Tornado,A small tornado of holy crosses that heals you and your team,True,5
+Water_Earth,Water,Earth,Mud Wave,A mud wave that does area damage with a slight knockback,True,5
+Water_Nature,Water,Nature,Fallen-Tree Pond,A small pond ringed by fallen trees; after enough damage the water rushes out and knocks enemies back,True,5
+Water_Lightning,Water,Lightning,Storm Puddles,"A large rain cloud leaves puddles; lightning strikes them, electrifying and stunning enemies",True,5
+Water_Shadow,Water,Shadow,Shadow Jets,The clone also casts its own water jets,True,5
+Water_Faith,Water,Faith,Holy Water,A small straight jet that does extra damage to the undead,True,5
+Earth_Nature,Earth,Nature,Living Tree,Summons a living tree that fights the strongest mob nearby,True,5
+Earth_Lightning,Earth,Lightning,Copper Whip,An electric-looking copper whip that stuns,True,5
+Earth_Shadow,Earth,Shadow,Sand Step,Teleport into any sandstorm you created,True,5
+Earth_Faith,Earth,Faith,Falling Cross,"A holy cross rises from the ground, falls over and damages where it lands",True,5
+Nature_Lightning,Nature,Lightning,Charged Beasts,Your animals become charged with lightning,True,5
+Nature_Shadow,Nature,Shadow,Shadow Burrow,"Animals trade places with dark spots nearby, for dodging or surprise attacks",True,5
+Nature_Faith,Nature,Faith,Dove Descent,Doves come down from the sky and create a healing area,True,5
+Lightning_Shadow,Lightning,Shadow,Dark Lightning,Lightning bursts from dark spots in the ground and stuns enemies,True,5
+Lightning_Faith,Lightning,Faith,Judgment Light,"Holy light marks an area, blinds enemies there, then a giant lightning bolt strikes",True,5
+Shadow_Faith,Shadow,Faith,Risen Dead,Dead mobs in an area rise on your side and attack nearby hostile mobs,True,5

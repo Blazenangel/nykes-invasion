@@ -1,0 +1,11 @@
+Name,DisplayName,Tier,Notes
+Wood,Wood,1,Cheapest material
+Leather,Leather,2,"Faster movement, less defense"
+Chainmail,Chainmail,3,
+Copper,Copper,4,
+Gold,Gold,5,
+Bronze,Bronze,6,
+CastIron,Cast iron,7,
+Steel,Steel,8,
+Scaled,Scaled,9,
+Ultimium,Ultimium,10,Best material

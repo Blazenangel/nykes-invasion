@@ -1,0 +1,50 @@
+Name,DisplayName,Archetype
+Zombies,Zombies,Melee
+Skeletons,Skeletons,Melee
+Ghost,Ghost,Caster
+Rats,Rats,Swarm
+Barbarians,Barbarians,Brute
+HumanThievesAndMurderers,Human thieves and murderers,Melee
+DeathDogs,Death dogs,Swarm
+DarkElves,Dark elves,Caster
+LivingArmor,Living armor,Brute
+Squidwards,Squidwards,Ranged
+EvilPenguins,Evil penguins,Swarm
+EvilSnowMonsters,Evil snow monsters,Brute
+Yetis,Yetis,Brute
+Imps,Imps,Caster
+Dryad,Dryad,Caster
+Gnoll,Gnoll,Melee
+Goblin,Goblin,Melee
+Harpy,Harpy,Flying
+Hippogriff,Hippogriff,Flying
+SeaSpawn,Sea spawn,Melee
+Spiders,Spiders,Swarm
+Scarecrow,Scarecrow,Melee
+Piranhas,Piranhas,Swarm
+Hobgoblin,Hobgoblin,Melee
+Griffon,Griffon,Flying
+SeaHag,Sea hag,Caster
+IronGiant,Iron giant,Brute
+Wererat,Wererat,Melee
+Lizardfolk,Lizardfolk,Melee
+Merrow,Merrow,Melee
+Mimic,Mimic,Brute
+Myconid,Myconid,Caster
+Peryton,Peryton,Flying
+MinotaurSkeleton,Minotaur skeleton,Brute
+AwakenedTree,Awakened tree,Brute
+HunderShark,Hunder shark,Brute
+PolarBear,Polar bear,Brute
+CultFanatic,Cult fanatic,Caster
+Basilisk,Basilisk,Brute
+DisplacerBeast,Displacer beast,Melee
+FlailSnail,Flail snail,Brute
+GreenHag,Green hag,Caster
+Grell,Grell,Melee
+Manticore,Manticore,Ranged
+Mummy,Mummy,Melee
+Owlbear,Owlbear,Brute
+Banshee,Banshee,Caster
+Couatl,Couatl,Flying
+Wyrmling,Wyrmling,Brute

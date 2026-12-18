@@ -1,0 +1,29 @@
+# Unreal generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+**/Plugins/*/Binaries/
+**/Plugins/*/Intermediate/
+
+# IDE / build
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.pdb
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.tmp
+__pycache__/
+
+# Secrets
+.env
+*.pem
