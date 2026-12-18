@@ -18,9 +18,8 @@ A realistic dark-fantasy roguelite RPG in Unreal Engine 5: build a hero in the h
 ## How the pieces connect
 
 1. **Friends edit the Google design doc.**
-2. Every 4 hours a scheduled Claude task reads the doc. If it changed, it opens a pull request titled **"Design doc sync"** here. The PR updates the snapshot, the CSV data, the biome briefs and [`CHANGELOG.md`](CHANGELOG.md).
-3. Blazenangel reviews and merges that pull request.
-4. **Builders and agents** pick a task from the Project board, work on their own branch (one biome each) and open a pull request.
+2. Every 4 hours a scheduled Claude task reads the doc. If it changed, it commits the update straight to `main` as **"Design doc sync"**: the snapshot, the CSV data, the biome briefs, any code the change needs, and [`CHANGELOG.md`](CHANGELOG.md). No one has to approve it.
+3. **Builders and agents** pick a task from the Project board, work on their own branch (one biome each) and open a pull request.
 
 The full process, including rules for AI agents, is in [`docs/workflow.md`](docs/workflow.md) and [`CLAUDE.md`](CLAUDE.md).
 

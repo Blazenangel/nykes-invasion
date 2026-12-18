@@ -9,14 +9,11 @@
  Scheduled Claude task reads the doc
             |   (only if it changed)
             v
- Pull request "Design doc sync <date>"
+ Commit "Design doc sync <date>" pushed straight to main
    - docs/design-doc-snapshot.md   (the doc as text)
    - Content/Nykes/Data/*.csv      (new combos, races, bosses, items...)
    - docs/biomes/*.md              (boss and mob details per biome)
    - CHANGELOG.md                  (what changed and who changed it)
-            |
-            v   Blazenangel reviews and merges
- main branch
             |
             v
  Builders and agents pick tasks from the Project board,
@@ -28,16 +25,16 @@
 - Just write in the doc as usual. You don't need GitHub.
 - Put a boss or feature you designed under a heading or bullet with your name, e.g.
   "//Vic's ice siren queen". The sync keeps that credit.
-- Changes reach GitHub within about 4 hours, as a pull request that Blazenangel merges.
-- Want to see what changed? Read `CHANGELOG.md` or the latest "Design doc sync" pull request.
+- Changes reach GitHub automatically within about 4 hours.
+- Want to see what changed? Read `CHANGELOG.md` or the latest "Design doc sync" commit.
 
 ## For Blazenangel (owner)
 
-- Review each "Design doc sync" pull request: it lists every doc change it applied and anything it
-  skipped. Merge it, or comment on it with what to change.
+- Nothing to do for the doc sync: it commits to `main` on its own. Read `CHANGELOG.md` when you want
+  to see what it applied or skipped.
 - Turn biome briefs into issues on the Project board and assign each to a person or an agent.
-- Protect `main` (Settings > Branches > add rule: require a pull request before merging), so nothing
-  lands without review.
+- If you protect `main` with a "require a pull request" rule, let the Claude GitHub App bypass it, or
+  the doc sync can't push.
 
 ## For agents working on a biome
 

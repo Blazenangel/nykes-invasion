@@ -29,7 +29,7 @@ FrozenSea, TheMoon, DrownedCity, SandSea. Briefs are in `docs/biomes/`.
 
 ## Branches and pull requests
 
-- Never push to `main`. Branch from the latest `main`:
+- Never push to `main` (only the doc sync does). Branch from the latest `main`:
   - `biome/<biome-slug>` for biome work (e.g. `biome/mist-lake`), `feature/<short-name>` for shared
     systems, `fix/<short-name>` for fixes.
 - One task per pull request, linked to its issue on the Project board (`Closes #12`).
